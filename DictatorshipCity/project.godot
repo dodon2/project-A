@@ -21,6 +21,13 @@ config/icon="res://icon.svg"
 GameState="*res://scripts/game_state.gd"
 QuestSystem="*res://scripts/quest_system.gd"
 DialogueSystem="*res://scripts/dialogue_system.gd"
+NPCRelationshipSystem="*res://scripts/npc_relationship_system.gd"
+PrisonSystem="*res://scripts/prison_system.gd"
+InventorySystem="*res://scripts/inventory_system.gd"
+BuildingSystem="*res://scripts/building_system.gd"
+CombatSystem="*res://scripts/combat_system.gd"
+AdvancedDialogueSystem="*res://scripts/advanced_dialogue_system.gd"
+RandomEvents="*res://scripts/random_events_system.gd"
 
 [display]
 

@@ -1,0 +1,50 @@
+# Godot 4.x ignores
+.godot/
+*.import
+
+# Imported resources (if any)
+*.png.import
+*.jpg.import
+*.jpeg.import
+*.gif.import
+*.bmp.import
+*.svg.import
+*.scn.import
+*.tres.import
+*.tscn.import
+*.wav.import
+*.ogg.import
+*.mp3.import
+
+# User-specific settings
+.editorconfig
+.vscode/
+
+# Build outputs
+*.pck
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+
+# Logs
+*.log
+
+# Save files
+user://*.save
+*.sav
+
+# Export presets
+export_presets.cfg
+
+# Temporary files
+tmp/
+temp/
